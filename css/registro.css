@@ -1,0 +1,58 @@
+body{
+    background-color: rgb(186, 18, 228);
+}
+.registro{
+    border: 1px solid rgb(47, 0, 255);
+    border-radius: 3px;
+    background-color: rgb(204, 116, 197);
+    color: rgb(0, 0, 0);
+    width: 30%;
+    margin: auto;
+    padding: 15px;
+
+}
+legend{
+    font-size: medium;
+}
+
+article{
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+label{
+    width: 140px;
+}
+
+input{
+    width: 100%;
+    padding: 5px;
+    border-radius: 3px;
+    border: none;
+}
+.titulo-formulario{
+    background-color: blueviolet;
+    margin: 5px;
+    padding: 5px;
+
+    border: 1px solid red;
+    border-right: 5px dotted blue;
+    border-bottom: 5px double violet;
+    border-left: 5px dashed green;
+}
+.formulario{
+    box-shadow: 20px 10px 20px 10px black;
+    text-shadow: 5px 5px 20px blue;
+
+    background-color: rgb(241, 94, 217);
+    background-image: url(/img/empanadas-tipicas-gastronomia-venezolana-verduras-salsa_665346-2847.avif);
+}
+li{
+    margin-left: 20px;
+}
+body{
+    background-image: url(/img/empanadas-tipicas-gastronomia-venezolana-verduras-salsa_665346-2847.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
